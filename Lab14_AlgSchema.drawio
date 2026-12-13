@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mxfile host="app.diagrams.net" modified="2026-12-13T17:15:00.000Z" agent="Antigravity" version="24.7.17" type="device">
+  <diagram id="flowchart" name="Страница-1">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1080" pageHeight="1530" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="start" value="Начало" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=13;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="407" y="40" width="96" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="in_n" value="Вывести запрос.&lt;br&gt;Ввести размер n" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;size=16;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=13;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="345" y="122" width="220" height="66" as="geometry"/>
+        </mxCell>
+        <mxCell id="chk_n" value="n &lt;= 0 или n &gt; 100?" style="rhombus;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=13;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="310" y="224" width="290" height="88" as="geometry"/>
+        </mxCell>
+        <mxCell id="err_n" value="Вывести ошибку&lt;br&gt;размера массива" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;size=16;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=13;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="67" y="235" width="175" height="66" as="geometry"/>
+        </mxCell>
+        <mxCell id="init_in" value="i = 0" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=13;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="407" y="350" width="96" height="46" as="geometry"/>
+        </mxCell>
+        <mxCell id="loop_in" value="i &lt; n?" style="rhombus;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=13;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="375" y="434" width="160" height="76" as="geometry"/>
+        </mxCell>
+        <mxCell id="read_el" value="Ввести *(src + i)" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;size=16;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=13;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="677" y="442" width="185" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="inc_in" value="i = i + 1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=13;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="722" y="536" width="96" height="46" as="geometry"/>
+        </mxCell>
+        <mxCell id="in_dst" value="Ввести dst" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;size=16;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=13;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="365" y="570" width="180" height="58" as="geometry"/>
+        </mxCell>
+        <mxCell id="chk_valid" value="src == NULL или n &lt;= 0&lt;br&gt;или dst &lt;= 0?" style="rhombus;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=13;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="300" y="664" width="310" height="92" as="geometry"/>
+        </mxCell>
+        <mxCell id="set_c0" value="copied = 0" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=13;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="690" y="686" width="130" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="chk_dst" value="dst &gt; n?" style="rhombus;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=13;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="370" y="794" width="170" height="76" as="geometry"/>
+        </mxCell>
+        <mxCell id="set_dst" value="dst = n" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=13;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="620" y="809" width="110" height="46" as="geometry"/>
+        </mxCell>
+        <mxCell id="init_cp" value="front = (int*)src; back = src + (n - dst)&lt;br&gt;count = 0; i = 0" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=13;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="322" y="906" width="265" height="68" as="geometry"/>
+        </mxCell>
+        <mxCell id="loop_cp" value="i &lt; dst?" style="rhombus;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=13;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="375" y="1012" width="160" height="76" as="geometry"/>
+        </mxCell>
+        <mxCell id="chk_cmp" value="*front &lt; *back?" style="rhombus;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=13;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="610" y="1012" width="200" height="76" as="geometry"/>
+        </mxCell>
+        <mxCell id="do_copy" value="*front = *back&lt;br&gt;count = count + 1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=13;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="625" y="1124" width="170" height="54" as="geometry"/>
+        </mxCell>
+        <mxCell id="step_cp" value="i = i + 1&lt;br&gt;front++; back++" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=13;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="620" y="1214" width="180" height="54" as="geometry"/>
+        </mxCell>
+        <mxCell id="set_copied" value="copied = count" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=13;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="380" y="1236" width="150" height="46" as="geometry"/>
+        </mxCell>
+        <mxCell id="out_res" value="Вывести copied и&lt;br&gt;итоговый массив src" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;size=16;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=13;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="335" y="1344" width="240" height="62" as="geometry"/>
+        </mxCell>
+        <mxCell id="end" value="Конец" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=13;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="407" y="1442" width="96" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_start_inn" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;fontFamily=Arial;fontSize=13;fontColor=#000000;endArrow=classic;endFill=1;" edge="1" parent="1" source="start" target="in_n">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="455" y="88" as="sourcePoint"/>
+            <mxPoint x="455" y="122" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_inn_chkn" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;fontFamily=Arial;fontSize=13;fontColor=#000000;endArrow=classic;endFill=1;" edge="1" parent="1" source="in_n" target="chk_n">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="455" y="188" as="sourcePoint"/>
+            <mxPoint x="455" y="224" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_chkn_err" value="Да" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;fontFamily=Arial;fontSize=13;fontColor=#000000;endArrow=classic;endFill=1;" edge="1" parent="1" source="chk_n" target="err_n">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="310" y="268" as="sourcePoint"/>
+            <mxPoint x="235" y="268" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_err_end" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;fontFamily=Arial;fontSize=13;fontColor=#000000;endArrow=classic;endFill=1;" edge="1" parent="1" source="err_n" target="end">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="75" y="268" as="sourcePoint"/>
+            <mxPoint x="407" y="1466" as="targetPoint"/>
+            <Array as="points">
+              <mxPoint x="40" y="268"/>
+              <mxPoint x="40" y="1466"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_chkn_init" value="Нет" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;fontFamily=Arial;fontSize=13;fontColor=#000000;endArrow=classic;endFill=1;" edge="1" parent="1" source="chk_n" target="init_in">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="455" y="312" as="sourcePoint"/>
+            <mxPoint x="455" y="350" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_init_loopin" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;fontFamily=Arial;fontSize=13;fontColor=#000000;endArrow=classic;endFill=1;" edge="1" parent="1" source="init_in" target="loop_in">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="455" y="396" as="sourcePoint"/>
+            <mxPoint x="455" y="434" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_loopin_read" value="Да" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;fontFamily=Arial;fontSize=13;fontColor=#000000;endArrow=classic;endFill=1;" edge="1" parent="1" source="loop_in" target="read_el">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="535" y="472" as="sourcePoint"/>
+            <mxPoint x="685" y="472" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_read_inc" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;fontFamily=Arial;fontSize=13;fontColor=#000000;endArrow=classic;endFill=1;" edge="1" parent="1" source="read_el" target="inc_in">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="770" y="502" as="sourcePoint"/>
+            <mxPoint x="770" y="536" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_inc_loopin" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;fontFamily=Arial;fontSize=13;fontColor=#000000;endArrow=classic;endFill=1;" edge="1" parent="1" source="inc_in" target="loop_in">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="818" y="559" as="sourcePoint"/>
+            <mxPoint x="455" y="414" as="targetPoint"/>
+            <Array as="points">
+              <mxPoint x="910" y="559"/>
+              <mxPoint x="910" y="414"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_loopin_indst" value="Нет" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;fontFamily=Arial;fontSize=13;fontColor=#000000;endArrow=classic;endFill=1;" edge="1" parent="1" source="loop_in" target="in_dst">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="455" y="510" as="sourcePoint"/>
+            <mxPoint x="455" y="570" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_indst_chkval" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;fontFamily=Arial;fontSize=13;fontColor=#000000;endArrow=classic;endFill=1;" edge="1" parent="1" source="in_dst" target="chk_valid">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="455" y="628" as="sourcePoint"/>
+            <mxPoint x="455" y="664" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_chkval_c0" value="Да" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;fontFamily=Arial;fontSize=13;fontColor=#000000;endArrow=classic;endFill=1;" edge="1" parent="1" source="chk_valid" target="set_c0">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="610" y="710" as="sourcePoint"/>
+            <mxPoint x="690" y="710" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_c0_out" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;fontFamily=Arial;fontSize=13;fontColor=#000000;endArrow=classic;endFill=1;" edge="1" parent="1" source="set_c0" target="out_res">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="820" y="710" as="sourcePoint"/>
+            <mxPoint x="455" y="1316" as="targetPoint"/>
+            <Array as="points">
+              <mxPoint x="1015" y="710"/>
+              <mxPoint x="1015" y="1316"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_chkval_chkdst" value="Нет" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;fontFamily=Arial;fontSize=13;fontColor=#000000;endArrow=classic;endFill=1;" edge="1" parent="1" source="chk_valid" target="chk_dst">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="455" y="756" as="sourcePoint"/>
+            <mxPoint x="455" y="794" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_chkdst_setdst" value="Да" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;fontFamily=Arial;fontSize=13;fontColor=#000000;endArrow=classic;endFill=1;" edge="1" parent="1" source="chk_dst" target="set_dst">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="540" y="832" as="sourcePoint"/>
+            <mxPoint x="620" y="832" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_setdst_initcp" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;fontFamily=Arial;fontSize=13;fontColor=#000000;endArrow=classic;endFill=1;" edge="1" parent="1" source="set_dst" target="init_cp">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="675" y="855" as="sourcePoint"/>
+            <mxPoint x="455" y="888" as="targetPoint"/>
+            <Array as="points">
+              <mxPoint x="675" y="888"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_chkdst_initcp" value="Нет" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;fontFamily=Arial;fontSize=13;fontColor=#000000;endArrow=classic;endFill=1;" edge="1" parent="1" source="chk_dst" target="init_cp">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="455" y="870" as="sourcePoint"/>
+            <mxPoint x="455" y="906" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_initcp_loopcp" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;fontFamily=Arial;fontSize=13;fontColor=#000000;endArrow=classic;endFill=1;" edge="1" parent="1" source="init_cp" target="loop_cp">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="455" y="974" as="sourcePoint"/>
+            <mxPoint x="455" y="1012" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_loopcp_cmp" value="Да" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;fontFamily=Arial;fontSize=13;fontColor=#000000;endArrow=classic;endFill=1;" edge="1" parent="1" source="loop_cp" target="chk_cmp">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="535" y="1050" as="sourcePoint"/>
+            <mxPoint x="610" y="1050" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_cmp_copy" value="Да" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;fontFamily=Arial;fontSize=13;fontColor=#000000;endArrow=classic;endFill=1;" edge="1" parent="1" source="chk_cmp" target="do_copy">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="710" y="1088" as="sourcePoint"/>
+            <mxPoint x="710" y="1124" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_copy_step" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;fontFamily=Arial;fontSize=13;fontColor=#000000;endArrow=classic;endFill=1;" edge="1" parent="1" source="do_copy" target="step_cp">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="710" y="1178" as="sourcePoint"/>
+            <mxPoint x="710" y="1214" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_cmp_step" value="Нет" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;fontFamily=Arial;fontSize=13;fontColor=#000000;endArrow=classic;endFill=1;" edge="1" parent="1" source="chk_cmp" target="step_cp">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="810" y="1050" as="sourcePoint"/>
+            <mxPoint x="710" y="1196" as="targetPoint"/>
+            <Array as="points">
+              <mxPoint x="880" y="1050"/>
+              <mxPoint x="880" y="1196"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_step_loopcp" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;fontFamily=Arial;fontSize=13;fontColor=#000000;endArrow=classic;endFill=1;" edge="1" parent="1" source="step_cp" target="loop_cp">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="710" y="1268" as="sourcePoint"/>
+            <mxPoint x="455" y="994" as="targetPoint"/>
+            <Array as="points">
+              <mxPoint x="710" y="1296"/>
+              <mxPoint x="950" y="1296"/>
+              <mxPoint x="950" y="994"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_loopcp_setc" value="Нет" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;fontFamily=Arial;fontSize=13;fontColor=#000000;endArrow=classic;endFill=1;" edge="1" parent="1" source="loop_cp" target="set_copied">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="455" y="1088" as="sourcePoint"/>
+            <mxPoint x="455" y="1236" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_setc_out" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;fontFamily=Arial;fontSize=13;fontColor=#000000;endArrow=classic;endFill=1;" edge="1" parent="1" source="set_copied" target="out_res">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="455" y="1282" as="sourcePoint"/>
+            <mxPoint x="455" y="1344" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_out_end" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;fontFamily=Arial;fontSize=13;fontColor=#000000;endArrow=classic;endFill=1;" edge="1" parent="1" source="out_res" target="end">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="455" y="1406" as="sourcePoint"/>
+            <mxPoint x="455" y="1442" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

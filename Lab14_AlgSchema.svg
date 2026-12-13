@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1530" viewBox="0 0 1080 1530">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#000000"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="1080" height="1530" fill="#ffffff"/>
+<polyline points="455,88 455,122" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)"/>
+<polyline points="455,188 455,224" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)"/>
+<polyline points="310,268 235,268" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="275" y="256" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#000000">Да</text>
+<polyline points="75,268 40,268 40,1466 407,1466" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)"/>
+<polyline points="455,312 455,350" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="474" y="330" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#000000">Нет</text>
+<polyline points="455,396 455,434" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)"/>
+<polyline points="535,472 685,472" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="605" y="460" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#000000">Да</text>
+<polyline points="770,502 770,536" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)"/>
+<polyline points="818,559 910,559 910,414 455,414" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)"/>
+<polyline points="455,510 455,570" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="474" y="538" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#000000">Нет</text>
+<polyline points="455,628 455,664" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)"/>
+<polyline points="610,710 690,710" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="650" y="698" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#000000">Да</text>
+<polyline points="820,710 1015,710 1015,1316 455,1316" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)"/>
+<polyline points="455,756 455,794" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="474" y="774" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#000000">Нет</text>
+<polyline points="540,832 620,832" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="578" y="820" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#000000">Да</text>
+<polyline points="675,855 675,888 455,888" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)"/>
+<polyline points="455,870 455,906" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="474" y="882" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#000000">Нет</text>
+<polyline points="455,974 455,1012" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)"/>
+<polyline points="535,1050 610,1050" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="572" y="1038" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#000000">Да</text>
+<polyline points="710,1088 710,1124" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="728" y="1106" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#000000">Да</text>
+<polyline points="710,1178 710,1214" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)"/>
+<polyline points="810,1050 880,1050 880,1196 710,1196" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="845" y="1038" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#000000">Нет</text>
+<polyline points="710,1268 710,1296 950,1296 950,994 455,994" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)"/>
+<polyline points="455,1088 455,1236" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="474" y="1155" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#000000">Нет</text>
+<polyline points="455,1282 455,1344" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)"/>
+<polyline points="455,1406 455,1442" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="407.0" y="40" width="96" height="48" rx="24.0" ry="24.0" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="455" y="68.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="13.5" fill="#000000">Начало</text>
+<polygon points="361.0,122 565.0,122 549.0,188 345.0,188" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="455" y="150.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="13.5" fill="#000000">Вывести запрос.</text>
+<text x="455" y="168.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="13.5" fill="#000000">Ввести размер n</text>
+<polygon points="455,224 600.0,268.0 455,312 310.0,268.0" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="455" y="272.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="13.5" fill="#000000">n &lt;= 0 или n &gt; 100?</text>
+<polygon points="83.5,235 242.5,235 226.5,301 67.5,301" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="155" y="263.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="13.5" fill="#000000">Вывести ошибку</text>
+<text x="155" y="281.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="13.5" fill="#000000">размера массива</text>
+<rect x="407.0" y="350" width="96" height="46" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="455" y="377.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="13.5" fill="#000000">i = 0</text>
+<polygon points="455,434 535.0,472.0 455,510 375.0,472.0" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="455" y="476.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="13.5" fill="#000000">i &lt; n?</text>
+<polygon points="693.5,442 862.5,442 846.5,502 677.5,502" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="770" y="476.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="13.5" fill="#000000">Ввести *(src + i)</text>
+<rect x="722.0" y="536" width="96" height="46" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="770" y="563.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="13.5" fill="#000000">i = i + 1</text>
+<polygon points="381.0,570 545.0,570 529.0,628 365.0,628" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="455" y="603.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="13.5" fill="#000000">Ввести dst</text>
+<polygon points="455,664 610.0,710.0 455,756 300.0,710.0" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="455" y="705.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="13.5" fill="#000000">src == NULL или n &lt;= 0</text>
+<text x="455" y="723.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="13.5" fill="#000000">или dst &lt;= 0?</text>
+<rect x="690.0" y="686" width="130" height="48" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="755" y="714.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="13.5" fill="#000000">copied = 0</text>
+<polygon points="455,794 540.0,832.0 455,870 370.0,832.0" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="455" y="836.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="13.5" fill="#000000">dst &gt; n?</text>
+<rect x="620.0" y="809" width="110" height="46" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="675" y="836.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="13.5" fill="#000000">dst = n</text>
+<rect x="322.5" y="906" width="265" height="68" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="455" y="935.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="13.5" fill="#000000">front = (int*)src; back = src + (n - dst)</text>
+<text x="455" y="953.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="13.5" fill="#000000">count = 0; i = 0</text>
+<polygon points="455,1012 535.0,1050.0 455,1088 375.0,1050.0" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="455" y="1054.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="13.5" fill="#000000">i &lt; dst?</text>
+<polygon points="710,1012 810.0,1050.0 710,1088 610.0,1050.0" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="710" y="1054.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="13.5" fill="#000000">*front &lt; *back?</text>
+<rect x="625.0" y="1124" width="170" height="54" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="710" y="1146.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="13.5" fill="#000000">*front = *back</text>
+<text x="710" y="1164.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="13.5" fill="#000000">count = count + 1</text>
+<rect x="620.0" y="1214" width="180" height="54" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="710" y="1236.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="13.5" fill="#000000">i = i + 1</text>
+<text x="710" y="1254.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="13.5" fill="#000000">front++; back++</text>
+<rect x="380.0" y="1236" width="150" height="46" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="455" y="1263.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="13.5" fill="#000000">copied = count</text>
+<polygon points="351.0,1344 575.0,1344 559.0,1406 335.0,1406" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="455" y="1370.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="13.5" fill="#000000">Вывести copied и</text>
+<text x="455" y="1388.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="13.5" fill="#000000">итоговый массив src</text>
+<rect x="407.0" y="1442" width="96" height="48" rx="24.0" ry="24.0" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="455" y="1470.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="13.5" fill="#000000">Конец</text>
+</svg>
